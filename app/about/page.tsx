@@ -9,15 +9,6 @@ export default function AboutPage() {
   
   return (
     <main className="p-8">
-      {/* Navigation */}
-      <nav className="mb-8 flex gap-4 border-b pb-4">
-        <Link href="/" className="text-blue-600 hover:underline">
-          Home
-        </Link>
-        <Link href="/about" className="text-blue-600 hover:underline">
-          About
-        </Link>
-      </nav>
 
       {/* Page Content */}
       <h1 className="text-3xl font-bold text-purple-600 mb-6">
