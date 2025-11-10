@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Counter from './components/Counter'  // ← Relative import
 
 export default function Home() {
   const myName = "David"
@@ -17,6 +18,11 @@ export default function Home() {
       <p className="mt-2 text-green-600">
         I'm learning: {techStack.join(", ")}
       </p>
+
+      <div className="mt-8">
+        <h2 className="text-2xl font-bold mb-4">Interactive Counter:</h2>
+        <Counter />
+      </div>
     </main>
   )
 }
