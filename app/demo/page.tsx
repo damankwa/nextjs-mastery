@@ -1,4 +1,4 @@
-import NameInput from '../components/NameInput'  // ← Go up one level (..)
+import NameInput from '../components/NameInput' // ← Go up one level (..)
 
 export default function DemoPage() {
   return (
@@ -7,7 +7,7 @@ export default function DemoPage() {
       <p className="mb-6 text-gray-600">
         This page demonstrates Server and Client components working together.
       </p>
-      
+
       <NameInput />
     </main>
   )

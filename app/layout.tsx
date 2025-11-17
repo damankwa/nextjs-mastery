@@ -7,11 +7,7 @@ export const metadata: Metadata = {
   description: 'Learning Next.js, Supabase, and n8n',
 }
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>
@@ -28,9 +24,7 @@ export default function RootLayout({
         </nav>
 
         {/* Page Content Goes Here */}
-        <div className="max-w-6xl mx-auto">
-          {children}
-        </div>
+        <div className="max-w-6xl mx-auto">{children}</div>
       </body>
     </html>
   )
